@@ -25,5 +25,5 @@ Les sources sont commentées.
 
 # Exercices
 * [Exercice 1. Injection SQL](./exercice1.md)
-* [Exercice 2. Cross Site Scripting](./exercice2.md)]
+* [Exercice 2. Cross Site Scripting](./exercice2.md)
 * [Exercice 3. Path Traversal](./exercice3.md)
